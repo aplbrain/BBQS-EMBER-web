@@ -1044,7 +1044,7 @@
           at <LinkText href="mailto:emberarchive@jhuapl.org" text="emberarchive@jhuapl.org" />.
         </p>
 
-        <p>Last Updated: February 17, 2025</p>
+        <p>Last Updated: October 20, 2026</p>
       </div>
     </div>
   </q-page>

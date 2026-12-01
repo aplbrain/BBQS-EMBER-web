@@ -3,7 +3,7 @@
     <div class="q-py-lg text-bold">EMBER Website Privacy Policy</div>
     <div class="row justify-center">
       <div class="col-7">
-        <p><span class="text-bold">Effective Date:</span> 2/24/2025</p>
+        <p><span class="text-bold">Effective Date:</span> 10/20/2026</p>
 
         <p>
           The Johns Hopkins University Applied Physics Laboratory, LLC (JHU/APL) ("<span
