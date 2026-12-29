@@ -1,4 +1,4 @@
-import type { QTableColumn } from 'quasar/dist/types/api/qtable.js';
+import { type QTableColumn } from 'quasar';
 
 export interface ProjectComputedData {
   authorInitials: string;

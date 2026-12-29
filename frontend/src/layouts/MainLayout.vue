@@ -137,9 +137,9 @@
 </template>
 
 <script setup lang="ts">
-import { ASSETS_BASE_URL } from 'src/assets';
-import { defaultTabs } from 'src/constants/mainLayout';
-import type { Tab } from 'src/models/mainLayout';
+import { ASSETS_BASE_URL } from '@/assets';
+import { defaultTabs } from '@/constants/mainLayout';
+import type { Tab } from '@/models/mainLayout';
 import { ref } from 'vue';
 
 const tabs = ref<Tab[]>(defaultTabs);

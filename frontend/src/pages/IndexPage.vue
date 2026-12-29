@@ -106,9 +106,9 @@
 
 <script setup lang="ts">
 import { ref } from 'vue';
-import LinkText from 'src/components/LinkText.vue';
-import { links } from 'src/constants/links';
-import { scrollTo } from 'src/utils/scroll';
+import LinkText from '@/components/LinkText.vue';
+import { links } from '@/constants/links';
+import { scrollTo } from '@/utils/scroll';
 
 // Scrollable Section
 const sectionRefEl = ref<HTMLElement | null>(null);

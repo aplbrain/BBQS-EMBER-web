@@ -81,12 +81,12 @@
 </template>
 
 <script setup lang="ts">
-import LinkText from 'src/components/LinkText.vue';
-import PageTitle from 'src/components/PageTitle.vue';
-import { links } from 'src/constants/links';
-import type { ProjectModel } from 'src/models/projects';
-import { ProjectTableColumns } from 'src/models/projects';
-import projectsService from 'src/services/projects.service';
+import LinkText from '@/components/LinkText.vue';
+import PageTitle from '@/components/PageTitle.vue';
+import { links } from '@/constants/links';
+import type { ProjectModel } from '@/models/projects';
+import { ProjectTableColumns } from '@/models/projects';
+import projectsService from '@/services/projects.service';
 import { onMounted, ref } from 'vue';
 
 const projects = ref<ProjectModel[]>([]);

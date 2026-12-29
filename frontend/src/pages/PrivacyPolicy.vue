@@ -251,5 +251,5 @@
 </template>
 
 <script setup lang="ts">
-import LinkText from 'src/components/LinkText.vue';
+import LinkText from '@/components/LinkText.vue';
 </script>

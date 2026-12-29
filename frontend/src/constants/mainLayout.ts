@@ -1,4 +1,4 @@
-import type { Tab } from 'src/models/mainLayout';
+import type { Tab } from '@/models/mainLayout';
 import { urls } from './links';
 
 export const defaultTabs: Tab[] = [

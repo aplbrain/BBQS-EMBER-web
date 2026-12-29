@@ -3,40 +3,40 @@ import type { RouteRecordRaw } from 'vue-router';
 const routes: RouteRecordRaw[] = [
   {
     path: '/',
-    component: () => import('layouts/MainLayout.vue'),
+    component: () => import('@/layouts/MainLayout.vue'),
     children: [
-      { path: '', component: () => import('pages/IndexPage.vue') },
+      { path: '', component: () => import('@/pages/IndexPage.vue') },
       {
         path: 'projects',
-        component: () => import('pages/ProjectsPage.vue'),
+        component: () => import('@/pages/ProjectsPage.vue'),
       },
       {
         path: 'getting-started',
-        component: () => import('pages/GettingStartedPage.vue'),
+        component: () => import('@/pages/GettingStartedPage.vue'),
       },
       {
         path: 'tools',
-        component: () => import('pages/ToolsPage.vue'),
+        component: () => import('@/pages/ToolsPage.vue'),
       },
       {
         path: 'metadata',
-        component: () => import('pages/MetadataPage.vue'),
+        component: () => import('@/pages/MetadataPage.vue'),
       },
       {
         path: 'about',
-        component: () => import('pages/AboutPage.vue'),
+        component: () => import('@/pages/AboutPage.vue'),
       },
       {
         path: 'privacy',
-        component: () => import('pages/PrivacyPolicy.vue'),
+        component: () => import('@/pages/PrivacyPolicy.vue'),
       },
       {
         path: 'tos',
-        component: () => import('pages/TermsOfService.vue'),
+        component: () => import('@/pages/TermsOfService.vue'),
       },
       {
         path: 'project/:projectId',
-        component: () => import('pages/EmberProjectPage.vue'),
+        component: () => import('@/pages/EmberProjectPage.vue'),
         props: (route) => ({ projectId: route.params.projectId }),
       },
     ],
@@ -45,7 +45,7 @@ const routes: RouteRecordRaw[] = [
   // but you can also remove it
   {
     path: '/:catchAll(.*)*',
-    component: () => import('pages/ErrorNotFound.vue'),
+    component: () => import('@/pages/ErrorNotFound.vue'),
   },
 ];
 

@@ -3,8 +3,8 @@
  *
  * Contains organizations, team members, and image paths to populate the About page.
  */
-import type { OrganizationTeam } from 'src/models/about';
-import { ASSETS_BASE_URL } from 'src/assets';
+import type { OrganizationTeam } from '@/models/about';
+import { ASSETS_BASE_URL } from '@/assets';
 
 export const team: OrganizationTeam[] = [
   {
