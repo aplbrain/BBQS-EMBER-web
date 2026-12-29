@@ -137,10 +137,10 @@
 <script setup lang="ts">
 import { copyToClipboard } from 'quasar';
 import { ref } from 'vue';
-import LinkText from 'src/components/LinkText.vue';
-import PageTitle from 'src/components/PageTitle.vue';
-import { team } from 'src/constants/about';
-import { links } from 'src/constants/links';
+import LinkText from '@/components/LinkText.vue';
+import PageTitle from '@/components/PageTitle.vue';
+import { team } from '@/constants/about';
+import { links } from '@/constants/links';
 
 // Sections
 const contactUsSectionId = 'contact-us';

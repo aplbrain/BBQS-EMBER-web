@@ -3,7 +3,7 @@
 </template>
 
 <script setup lang="ts">
-import type { Link } from 'src/models/common';
+import type { Link } from '@/models/common';
 import { computed, type PropType } from 'vue';
 
 const props = defineProps({

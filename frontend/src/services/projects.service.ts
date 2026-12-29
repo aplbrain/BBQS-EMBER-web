@@ -1,13 +1,13 @@
 import type { AxiosResponse } from 'axios';
-import { api } from 'src/boot/axios';
+import { api } from '@/boot/axios';
 import type {
   ContributorModel,
   FundingModel,
   ProjectModel,
   PublicationModel,
   TaxonomyModel,
-} from 'src/models/projects';
-import type { components } from 'src/services/schema';
+} from '@/models/projects';
+import type { components } from '@/services/schema';
 
 const PROJECT_APL_URL = '/api/projects';
 

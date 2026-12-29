@@ -61,10 +61,10 @@
 </template>
 
 <script setup lang="ts">
-import LinkText from 'src/components/LinkText.vue';
-import PageTitle from 'src/components/PageTitle.vue';
-import { hearthApps } from 'src/constants/hearth';
-import { links, urls } from 'src/constants/links';
+import LinkText from '@/components/LinkText.vue';
+import PageTitle from '@/components/PageTitle.vue';
+import { hearthApps } from '@/constants/hearth';
+import { links, urls } from '@/constants/links';
 </script>
 
 <style scoped>

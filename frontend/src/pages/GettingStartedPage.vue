@@ -175,10 +175,10 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue';
 import { useRoute } from 'vue-router';
-import LinkText from 'src/components/LinkText.vue';
-import PageTitle from 'src/components/PageTitle.vue';
-import { links } from 'src/constants/links';
-import { scrollTo } from 'src/utils/scroll';
+import LinkText from '@/components/LinkText.vue';
+import PageTitle from '@/components/PageTitle.vue';
+import { links } from '@/constants/links';
+import { scrollTo } from '@/utils/scroll';
 
 const route = useRoute();
 

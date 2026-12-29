@@ -1,9 +1,9 @@
 import axios from 'axios';
-import { boot } from 'quasar/wrappers';
+import { defineBoot } from '#q-app';
 
 const baseUrl = import.meta.env.VITE_API_BASE_URL;
 const api = axios.create({ baseURL: baseUrl });
 
-export default boot(() => {});
+export default defineBoot(() => {});
 
 export { api };

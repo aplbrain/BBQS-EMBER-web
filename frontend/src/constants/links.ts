@@ -3,7 +3,7 @@
  *
  * Contains commonly re-used links throughout the website.
  */
-import type { Link } from 'src/models/common';
+import type { Link } from '@/models/common';
 
 export const urls = {
   ember_dandi: 'https://dandi.emberarchive.org',

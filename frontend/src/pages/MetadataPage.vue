@@ -25,7 +25,7 @@
 </template>
 
 <script setup lang="ts">
-import LinkText from 'src/components/LinkText.vue';
-import PageTitle from 'src/components/PageTitle.vue';
-import { links } from 'src/constants/links';
+import LinkText from '@/components/LinkText.vue';
+import PageTitle from '@/components/PageTitle.vue';
+import { links } from '@/constants/links';
 </script>

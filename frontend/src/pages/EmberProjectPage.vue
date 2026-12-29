@@ -303,10 +303,10 @@
 </template>
 
 <script setup lang="ts">
-import LinkText from 'src/components/LinkText.vue';
-import { urls } from 'src/constants/links';
-import type { ProjectComputedData, ProjectModel, TaxonomyModel } from 'src/models/projects';
-import projectService from 'src/services/projects.service';
+import LinkText from '@/components/LinkText.vue';
+import { urls } from '@/constants/links';
+import type { ProjectComputedData, ProjectModel, TaxonomyModel } from '@/models/projects';
+import projectService from '@/services/projects.service';
 import { computed, onMounted, ref } from 'vue';
 import { copyToClipboard, useQuasar } from 'quasar';
 import MarkdownIt from 'markdown-it';
